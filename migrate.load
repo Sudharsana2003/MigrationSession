@@ -1,0 +1,7 @@
+LOAD DATABASE
+    FROM sqlite:///mnt/c/Users/user/Desktop/sqlite_to_postgres/db.sqlite3
+    INTO postgresql://bookstore_user:bs123@172.20.0.1:5433/bookstore_db2
+
+WITH include drop, create tables, create indexes, reset sequences
+
+SET work_mem to '16MB', maintenance_work_mem to '512MB';

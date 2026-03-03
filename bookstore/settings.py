@@ -76,7 +76,7 @@ WSGI_APPLICATION = 'bookstore.wsgi.application'
 DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.postgresql',
-        'NAME': 'bookstore_db',
+        'NAME': 'bookstore_db2',
         'USER': 'bookstore_user',
         'PASSWORD': 'bs123',
         'HOST': 'localhost',
